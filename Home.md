@@ -12,10 +12,10 @@ This Wiki explains how Compat API works internally and how mod developers can us
 
 📑 Pages
 
-1. [How Compat API Works](https://github.com/fixerlink/CompatAPI/wiki/_new#)
-2. [For Mod Authors](https://github.com/fixerlink/CompatAPI/wiki/_new#)
-3. [Directory Structure](https://github.com/fixerlink/CompatAPI/wiki/_new#)
-4. [Loot Modifiers](https://github.com/fixerlink/CompatAPI/wiki/_new#)
-5. [Compatibility Conditions](https://github.com/fixerlink/CompatAPI/wiki/_new#)
-6. [Config System](https://github.com/fixerlink/CompatAPI/wiki/_new#)
-7. [FAQ](https://github.com/fixerlink/CompatAPI/wiki/_new#)
+1. [How Compat API Works](https://github.com/fixerlink/CompatAPI/wiki/How-Compat-API-Works)
+2. [For Mod Authors](https://github.com/fixerlink/CompatAPI/wiki/For-Mod-Authors)
+3. [Directory Structure](https://github.com/fixerlink/CompatAPI/wiki/Directory-Structure)
+4. [Loot Modifiers](https://github.com/fixerlink/CompatAPI/wiki/Loot-Modifiers)
+5. [Compatibility Conditions](https://github.com/fixerlink/CompatAPI/wiki/Compatibility-Conditions)
+6. [Config System](https://github.com/fixerlink/CompatAPI/wiki/Config-System)
+7. [FAQ](https://github.com/fixerlink/CompatAPI/wiki/FAQ)
