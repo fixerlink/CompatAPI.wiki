@@ -1,7 +1,7 @@
 Every example below includes:
 
 - Before API wraps it — what you write
-- After API wraps it — what Forge actually receives (API automatically inserts compatapi:compat_enabled)
+- After API wraps it — what Forge/Neoforge actually receives (API automatically inserts compatapi:compat_enabled)
 
 
 # 1. `compatapi:add_simple_item`
