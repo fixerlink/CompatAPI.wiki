@@ -168,7 +168,7 @@ Compat API uses a global configuration file shared by all mods using the system.
 
 ## Fields:
 * timezone - defines the timezone used for all date-based special evaluations
-* birthday - defines a user birthday used only by holidays/birthday
+* birthday - defines a user birthday used only by `holidays/birthday`
 Supported formats: MM-DD or YYYY-MM-DD
 
 The configured timezone is applied to all calendar checks. If not specified, the system falls back to the default server timezone.
