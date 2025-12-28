@@ -18,4 +18,5 @@ This Wiki explains how Compat API works internally and how mod developers can us
 4. [Loot Modifiers](https://github.com/fixerlink/CompatAPI/wiki/Loot-Modifiers)
 5. [Compatibility Conditions](https://github.com/fixerlink/CompatAPI/wiki/Compatibility-Conditions)
 6. [Config System](https://github.com/fixerlink/CompatAPI/wiki/Config-System)
-7. [FAQ](https://github.com/fixerlink/CompatAPI/wiki/FAQ)
+7. [Modules](https://github.com/fixerlink/CompatAPI/wiki/Modules)
+8. [FAQ](https://github.com/fixerlink/CompatAPI/wiki/FAQ)
